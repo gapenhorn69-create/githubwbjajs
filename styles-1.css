@@ -1,0 +1,122 @@
+:root{
+  --paper: #f7f4ee;
+  --ink: #20232b;
+  --muted: #5c5f6a;
+  --ochre: #c8862d;
+  --line: #d9d3c4;
+
+  --display: 'Source Serif 4', serif;
+  --body: 'Inter', sans-serif;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  line-height: 1.7;
+  padding: 0 20px;
+}
+
+hr{
+  max-width: 640px;
+  margin: 40px auto;
+  border: none;
+  border-top: 1px solid var(--line);
+}
+
+h1, h2, h3{
+  font-family: var(--display);
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+h2{
+  font-size: 1.4rem;
+  color: var(--ink);
+  position: relative;
+  padding-bottom: 8px;
+}
+h2::after{
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 36px;
+  height: 3px;
+  background: var(--ochre);
+  border-radius: 2px;
+}
+
+h3{
+  font-size: 1.05rem;
+  color: var(--ochre);
+  margin-top: 22px;
+}
+
+p{
+  color: #34373f;
+  max-width: 640px;
+}
+
+b, strong{ color: var(--ink); }
+
+i{ color: var(--muted); }
+
+mark{
+  background: rgba(200, 134, 45, 0.22);
+  color: var(--ink);
+  padding: 1px 4px;
+  border-radius: 2px;
+}
+
+/* ---------- header ---------- */
+.profile-header{
+  max-width: 640px;
+  margin: 60px auto 0;
+  text-align: center;
+}
+.avatar{
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: #ece6d8;
+  border: 2px dashed var(--line);
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--body);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.profile-header h1{
+  font-size: 2.4rem;
+}
+.profile-header .meta{
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+/* ---------- sections ---------- */
+.about, .interests{
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* ---------- footer ---------- */
+.quote-footer{
+  max-width: 640px;
+  margin: 0 auto 70px;
+  text-align: center;
+  padding-top: 10px;
+}
+.quote-footer p{
+  margin: 0 auto;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
